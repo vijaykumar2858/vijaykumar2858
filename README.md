@@ -95,9 +95,16 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ## 💡 Developer Quote
 
-> ### "Every great developer starts as a beginner."
->
-> *Keep learning. Keep building. Keep improving.* 
+<table>
+  <tr>
+    <td align="center">
+      <br />
+      <h3>"Every great developer starts as a beginner."</h3>
+      <p><em>Keep learning. Keep building. Keep improving. 🚀</em></p>
+      <br />
+    </td>
+  </tr>
+</table>
 
 ---
 
