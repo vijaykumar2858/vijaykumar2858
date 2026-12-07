@@ -50,6 +50,8 @@ I'm a final-year Computer Science Engineering student interested in building pra
 
 A full-stack task management application with authentication, role-based authorization and admin user management.
 
+**Technologies:** React.js • Node.js • Express.js • MongoDB • Mongoose • JWT • Zod
+
 **Key Features:**
 - JWT authentication and role-based access control.
 - Complete Todo CRUD operations.
