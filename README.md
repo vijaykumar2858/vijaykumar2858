@@ -75,7 +75,7 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark&hide_border=true&hide_title=false)
 
 ---
 
