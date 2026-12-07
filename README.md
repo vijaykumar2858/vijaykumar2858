@@ -83,8 +83,6 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=vijaykumar2858&theme=dark&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=58A6FF&currStreakNum=58A6FF&sideNums=58A6FF)
 
----
-
 ### 💻 Most Used Languages
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5)
