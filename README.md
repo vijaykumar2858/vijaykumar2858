@@ -86,7 +86,7 @@ A collection of C programming exercises covering programming fundamentals and pr
 ## 🤝 Connect With Me
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/vijaykumar08)&nbsp;
-[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:vijaykashyap2858@gmail.com)&nbsp;
+[![Gmail](https://skillicons.dev/icons?i=gmail)](https://mail.google.com/mail/?view=cm&to=vijaykashyap2858@gmail.com)
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/vijaykumar2858)
 
 ---
