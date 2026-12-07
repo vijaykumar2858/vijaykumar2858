@@ -11,61 +11,82 @@ I'm a final-year Computer Science Engineering student interested in building pra
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-**Frontend**
-- HTML, CSS, JavaScript
-- React.js
-- Tailwind CSS
+### Frontend Development
 
-**Backend**
-- Node.js
-- Express.js
-- REST APIs
-- JWT Authentication
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+</p>
 
-**Database**
-- MongoDB
-- Mongoose
+### Backend Development
 
-**Tools**
-- Git & GitHub
-- Postman
-- VS Code
-- Render
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,render" />
+</p>
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-#### 1. Todo API – MERN Stack
+### 1. Todo API – MERN Stack
 
 A full-stack task management application with authentication, role-based authorization and admin user management.
 
+**Key Features:**
 - JWT authentication and role-based access control.
 - Complete Todo CRUD operations.
 - Search and limit functionality.
 - Admin dashboard with user management.
 - Light and dark themes.
 
-**Links:** [Live Application](https://todo-api-frontend-fnzb.onrender.com) | [Backend API](https://todo-api-backend-poo2.onrender.com) | [Source Code](https://github.com/vijaykumar2858/todo-api-mern)
+**Project Links:**
+
+[Live Application](https://todo-api-frontend-fnzb.onrender.com) | [Backend API](https://todo-api-backend-poo2.onrender.com) | [Source Code](https://github.com/vijaykumar2858/todo-api-mern)
 
 ---
 
-### 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark)
-
----
-
-### 🤝 Connect With Me
-
-- 📧 Email: vijaykashyap2858@gmail.com
-- 💼 LinkedIn: [Vijay Kumar](https://www.linkedin.com/in/vijaykumar08/)
-- 🐙 GitHub: [@vijaykumar2858](https://github.com/vijaykumar2858)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark" />
+</p>
 
 ---
 
-⭐ *Always learning, building and improving.*
+## 🤝 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/vijaykumar08/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:vijaykashyap2858@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/vijaykumar2858">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+⭐ Always learning, building and improving.
