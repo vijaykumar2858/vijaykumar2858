@@ -5,7 +5,7 @@
 I'm a final-year Computer Science Engineering student interested in building practical web applications and solving problems through code.
 
 - 💻 Currently focused on **MERN Stack Development**.
-- 🌱 Learning **Java, Data Structures & Algorithms**.
+- 🌱 Strengthening my programming fundamentals with **Java, Data Structures & Algorithms**.
 - 🚀 Building full-stack applications with real-world functionality.
 - 🎯 Working towards becoming a professional Software Developer.
 
@@ -15,33 +15,33 @@ I'm a final-year Computer Science Engineering student interested in building pra
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind](https://skillicons.dev/icons?i=html,css,js,react,tailwind)" />
+\</p>
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+\</p>
 
 ### Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" />
+\</p>
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,java,js" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,java,js](https://skillicons.dev/icons?i=c,java,js)" />
+\</p>
 
 ### Tools & Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,render" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,render](https://skillicons.dev/icons?i=git,github,vscode,postman,render)" />
+\</p>
 
 ---
 
@@ -52,6 +52,7 @@ I'm a final-year Computer Science Engineering student interested in building pra
 A full-stack task management application with authentication, role-based authorization and admin user management.
 
 **Key Features:**
+
 - JWT authentication and role-based access control.
 - Complete Todo CRUD operations.
 - Search and limit functionality.
@@ -62,37 +63,41 @@ A full-stack task management application with authentication, role-based authori
 
 [Live Application](https://todo-api-frontend-fnzb.onrender.com) | [Backend API](https://todo-api-backend-poo2.onrender.com) | [Source Code](https://github.com/vijaykumar2858/todo-api-mern)
 
+### 2. Java Coding Practice
+
+A collection of Java programming exercises covering core Java concepts, object-oriented programming and problem-solving.
+
+**Topics Covered:**
+
+- Java fundamentals and data types.
+- Object-oriented programming.
+- Inheritance, polymorphism and abstraction.
+- Exception handling and recursion.
+- Lambda expressions, nested classes and enums.
+
+[**Source Code**](https://github.com/vijaykumar2858/Java-Coding-Practice)
+
+### 3. C Coding Practice
+
+A collection of C programming exercises covering programming fundamentals and problem-solving.
+
+[**Source Code**](https://github.com/vijaykumar2858/C-Coding-Practice)
+
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180"
-    src="https://github-stats-extended.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark&hide_border=true" />
-</p>
+\<p align="center">   \<img height="180"     src="[https://github-stats-extended.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark&hide_border=true](https://github-stats-extended.vercel.app/api?username=vijaykumar2858\&show_icons=true\&theme=github_dark\&hide_border=true)" /> \</p>
 
 ### 💻 Most Used Languages
 
-<p align="center">
-  <img height="180"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
-</p>
+\<p align="center">   \<img height="180"     src="[https://github-stats-extended.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=vijaykumar2858\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/vijaykumar08/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
-  </a>
-  <a href="mailto:vijaykashyap2858@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="45" />
-  </a>
-  <a href="https://github.com/vijaykumar2858" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" height="45" />
-  </a>
-</p>
+\<p align="left">   \<a href="[https://www.linkedin.com/in/vijaykumar08/](https://www.linkedin.com/in/vijaykumar08/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="45" />   \</a>   \<a href="mailto\:vijaykashyap2858\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="45" />   \</a>   \<a href="[https://github.com/vijaykumar2858](https://github.com/vijaykumar2858)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="45" />   \</a> \</p>
 
 ---
 
