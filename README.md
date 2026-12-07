@@ -34,7 +34,7 @@ I'm a final-year Computer Science Engineering student interested in building pra
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js" />
+  <img src="https://skillicons.dev/icons?i=c,java,js" />
 </p>
 
 ### Tools & Platforms
