@@ -1,3 +1,5 @@
+![Profile Views](https://komarev.com/ghpvc/?username=vijaykumar2858&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge)
+
 # Hi, I'm Vijay Kumar 👋
 
 ### Full Stack Developer | MERN Stack | B.Tech CSE Student
