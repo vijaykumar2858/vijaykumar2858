@@ -119,6 +119,27 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ---
 
+<h2>💡 Developer Quote</h2>
+
+<table>
+  <tr>
+    <td bgcolor="#0d1117" width="600">
+      <br>
+      <h3>
+        <font color="#58a6ff">❝ Every great developer starts as a beginner. ❞</font>
+      </h3>
+      <br>
+      <p>
+        <em><font color="#c9d1d9">Keep learning. Keep building. Keep improving. 🚀</font></em>
+      </p>
+      <br>
+      <h3><font color="#58a6ff">—</font></h3>
+      <p><em><font color="#c9d1d9">A reminder for every developer</font></em></p>
+      <br>
+    </td>
+  </tr>
+</table>
+
 ## 🤝 Connect With Me
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/vijaykumar08)&nbsp;
