@@ -12,36 +12,35 @@ I'm a final-year Computer Science Engineering student interested in building pra
 ---
 
 ## 🛠️ Tech Stack
-
 ### Frontend Development
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,react,tailwind)
 
-<sub>HTML • CSS • JavaScript • React.js • Tailwind CSS</sub>
+<sub><b>HTML • CSS • JavaScript • React.js • Tailwind CSS</b></sub>
 
 ### Backend Development
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express)
 
-<sub>Node.js • Express.js</sub>
+<sub><b>Node.js • Express.js</b></sub>
 
 ### Database
 
 ![Database](https://skillicons.dev/icons?i=mongodb)
 
-<sub>MongoDB</sub>
+<sub><b>MongoDB</b></sub>
 
 ### Programming Languages
 
 ![Languages](https://skillicons.dev/icons?i=c,java,js)
 
-<sub>C • Java • JavaScript</sub>
+<sub><b>C • Java • JavaScript</b></sub>
 
 ### Tools & Platforms
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,render)
 
-<sub>Git • GitHub • VS Code • Postman • Render</sub>
+<sub><b>Git • GitHub • VS Code • Postman • Render</b></sub>
 
 ---
 
