@@ -12,6 +12,7 @@ I'm a final-year Computer Science Engineering student interested in building pra
 ---
 
 ## 🛠️ Tech Stack
+
 ### Frontend Development
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,react,tailwind)
@@ -88,13 +89,9 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark&hide_border=true&custom_title=Vijay%20Kumar%27s%20GitHub%20Stats)
 
----
-
 ### 🔥 GitHub Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=vijaykumar2858&theme=dark&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=58A6FF&currStreakNum=58A6FF&sideNums=58A6FF)
-
----
 
 ### 💻 Most Used Languages
 
