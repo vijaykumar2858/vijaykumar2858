@@ -103,27 +103,6 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ---
 
----
-
-## 💡 Developer Quote
-
-![Developer Quote](https://readme-daily-quotes.vercel.app/api?category=programming&bg_color=0d1117&quote_color=58a6ff&author_color=c3d1d9&accent_color=1f6feb)
-
----
-
----
-
-## 💡 Developer Quote
-
-![Developer Quote](https://readme-daily-quotes.vercel.app/api?quote=Every%20great%20developer%20starts%20as%20a%20beginner.&author=Vijay%20Kumar&bg_color=0d1117&quote_color=58a6ff&author_color=c3d1d9&accent_color=1f6feb)
-
----
-
-## 💡 Developer Quote
-
-![Developer Quote](https://readme-daily-quotes.vercel.app/api?quote=Every+great+developer+starts+as+a+beginner.%0AKeep+learning.+Keep+building.+Keep+improving.+%F0%9F%9A%80&author=A+reminder+for+every+developer&bg_color=0d1117&quote_color=58a6ff&author_color=c3d1d9&accent_color=1f6feb&font=helvetica&border_radius=10)
-
-
 ## 💡 Developer Quote
 
 ![Developer Quote](https://readme-daily-quotes.vercel.app/api?quote=Every+great+developer+starts+as+a+beginner.&author=Keep+learning.+Keep+building.+Keep+improving.+%F0%9F%9A%80&bg_color=0d1117&quote_color=58a6ff&author_color=c3d1d9&accent_color=1f6feb&font=helvetica&border_radius=10)
