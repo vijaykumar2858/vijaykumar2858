@@ -119,26 +119,10 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ---
 
-<h2>💡 Developer Quote</h2>
+## 💡 Developer Quote
 
-<table>
-  <tr>
-    <td bgcolor="#0d1117" width="600">
-      <br>
-      <h3>
-        <font color="#58a6ff">❝ Every great developer starts as a beginner. ❞</font>
-      </h3>
-      <br>
-      <p>
-        <em><font color="#c9d1d9">Keep learning. Keep building. Keep improving. 🚀</font></em>
-      </p>
-      <br>
-      <h3><font color="#58a6ff">—</font></h3>
-      <p><em><font color="#c9d1d9">A reminder for every developer</font></em></p>
-      <br>
-    </td>
-  </tr>
-</table>
+![Developer Quote](https://readme-daily-quotes.vercel.app/api?quote=Every+great+developer+starts+as+a+beginner.%0AKeep+learning.+Keep+building.+Keep+improving.+%F0%9F%9A%80&author=A+reminder+for+every+developer&bg_color=0d1117&quote_color=58a6ff&author_color=c3d1d9&accent_color=1f6feb&font=helvetica&border_radius=10)
+
 
 ## 🤝 Connect With Me
 
