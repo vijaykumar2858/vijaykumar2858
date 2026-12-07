@@ -91,19 +91,24 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ---
 
+## 💡 Developer Quote
+
+<p align="center">
+  <br />
+  <strong>"Every great developer starts as a beginner."</strong>
+  <br /><br />
+  <em>Keep learning. Keep building. Keep improving.</em>
+  <br />
+  <br />
+</p>
+
+---
+
 ## 🤝 Connect With Me
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/vijaykumar08)&nbsp;
 [![Gmail](https://skillicons.dev/icons?i=gmail)](https://mail.google.com/mail/?view=cm&to=vijaykashyap2858@gmail.com)
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/vijaykumar2858)
-
----
-
-## 💡 Developer Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer Quote" />
-</p>
 
 ---
 
