@@ -111,6 +111,14 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ---
 
+---
+
+## 💡 Developer Quote
+
+![Developer Quote](https://readme-daily-quotes.vercel.app/api?quote=Every%20great%20developer%20starts%20as%20a%20beginner.&author=Vijay%20Kumar&bg_color=0d1117&quote_color=58a6ff&author_color=c3d1d9&accent_color=1f6feb)
+
+---
+
 ## 🤝 Connect With Me
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/vijaykumar08)&nbsp;
