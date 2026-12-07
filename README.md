@@ -79,7 +79,7 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ---
 
-## 🔥 GitHub Contribution Streak
+### 🔥 GitHub Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=vijaykumar2858&theme=dark&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=58A6FF&currStreakNum=58A6FF&sideNums=58A6FF)
 
