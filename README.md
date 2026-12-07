@@ -99,4 +99,12 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ---
 
+## 💡 Developer Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer Quote" />
+</p>
+
+---
+
 ⭐ Always learning, building and improving.
