@@ -67,8 +67,13 @@ A full-stack task management application with authentication, role-based authori
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark&hide_border=true" />
+</p>
+
+### 💻 Most Used Languages
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
 </p>
 
 ---
