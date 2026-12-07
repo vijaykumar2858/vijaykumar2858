@@ -95,9 +95,31 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ## 💡 Developer Quote
 
-\<table width="100%">   \<tr>     \<td align="center" bgcolor="#0D1117">       \<br />       \<br />       \<h2>         \<font color="#58A6FF">"Every great developer starts as a beginner."\</font>       \</h2>       \<br />       \<p>         \<font color="#C9D1D9">\<i>Keep learning. Keep building. Keep improving.\</i>\</font>       \</p>       \<br />       \<p>         \<font color="#58A6FF">— A reminder for every developer\</font>       \</p>       \<br />       \<br />     \</td>   \</tr> \</table>
+\<table width="100%">
+&#x20; \<tr>
+&#x20;   \<td align="center" bgcolor="#0D1117">
+&#x20;     \<br />
+&#x20;     \<br />
+&#x20;     \<h2>
+&#x20;       \<font color="#58A6FF">"Every great developer starts as a beginner."\</font>
+&#x20;     \</h2>
+&#x20;     \<br />
+&#x20;     \<p>
+&#x20;       \<font color="#C9D1D9">\<i>Keep learning. Keep building. Keep improving.\</i>\</font>
+&#x20;     \</p>
+&#x20;     \<br />
+&#x20;     \<p>
+&#x20;       \<font color="#58A6FF">— A reminder for every developer\</font>
+&#x20;     \</p>
+&#x20;     \<br />
+&#x20;     \<br />
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
 ---
+
+
 
 
 
