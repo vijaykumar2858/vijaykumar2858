@@ -16,31 +16,31 @@ I'm a final-year Computer Science Engineering student interested in building pra
 ### Frontend Development
 
 <p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind](https://skillicons.dev/icons?i=html,css,js,react,tailwind)" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 </p>
 
 ### Backend Development
 
 <p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 ### Database
 
 <p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" />
+  <img src="https://skillicons.dev/icons?i=mongodb" />
 </p>
 
 ### Programming Languages
 
 <p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,java,js](https://skillicons.dev/icons?i=c,java,js)" />
+  <img src="https://skillicons.dev/icons?i=c,java,js" />
 </p>
 
 ### Tools & Platforms
 
 <p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,render](https://skillicons.dev/icons?i=git,github,vscode,postman,render)" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,render" />
 </p>
 
 ---
@@ -75,30 +75,4 @@ A collection of Java programming exercises covering core Java concepts, object-o
 - Exception handling and recursion.
 - Lambda expressions, nested classes and enums.
 
-[**Source Code**](https://github.com/vijaykumar2858/Java-Coding-Practice)
-
-### 3. C Coding Practice
-
-A collection of C programming exercises covering programming fundamentals and problem-solving.
-
-[**Source Code**](https://github.com/vijaykumar2858/C-Coding-Practice)
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img height="180"     src="[https://github-stats-extended.vercel.app/api?username=vijaykumar2858&show_icons=true&theme=github_dark&hide_border=true](https://github-stats-extended.vercel.app/api?username=vijaykumar2858\&show_icons=true\&theme=github_dark\&hide_border=true)" /> \</p>
-
-### 💻 Most Used Languages
-
-\<p align="center">   \<img height="180"     src="[https://github-stats-extended.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=vijaykumar2858\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" /> \</p>
-
----
-
-## 🤝 Connect With Me
-
-\<p align="left">   \<a href="[https://www.linkedin.com/in/vijaykumar08/](https://www.linkedin.com/in/vijaykumar08/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="45" />   \</a>   \<a href="mailto\:vijaykashyap2858\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="45" />   \</a>   \<a href="[https://github.com/vijaykumar2858](https://github.com/vijaykumar2858)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="45" />   \</a> \</p>
-
----
-
-⭐ Always learning, building and improving.
+[Source
