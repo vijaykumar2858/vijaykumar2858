@@ -1,5 +1,3 @@
-![Profile Views](https://komarev.com/ghpvc/?username=vijaykumar2858&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge)
-
 # Hi, I'm Vijay Kumar 👋
 
 ### Full Stack Developer | MERN Stack | B.Tech CSE Student
@@ -108,3 +106,5 @@ A collection of C programming exercises covering programming fundamentals and pr
 ---
 
 ⭐ Always learning, building and improving.
+
+![Profile Views](https://komarev.com/ghpvc/?username=vijaykumar2858&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge)
