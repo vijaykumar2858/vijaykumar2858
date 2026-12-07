@@ -16,6 +16,7 @@ I'm a final-year Computer Science Engineering student interested in building pra
 ### Frontend Development
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,react,tailwind)
+Html•Css•JavaScript•ReatJS•Tailwind
 
 ### Backend Development
 
