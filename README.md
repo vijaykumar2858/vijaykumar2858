@@ -79,7 +79,7 @@ A collection of C programming exercises covering programming fundamentals and pr
 
 ### 💻 Most Used Languages
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vijaykumar2858&layout=compact&theme=github_dark&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5)
 
 ---
 
