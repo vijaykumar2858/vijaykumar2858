@@ -15,33 +15,33 @@ I'm a final-year Computer Science Engineering student interested in building pra
 
 ### Frontend Development
 
-\<p>
+<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind](https://skillicons.dev/icons?i=html,css,js,react,tailwind)" />
-\</p>
+</p>
 
 ### Backend Development
 
-\<p>
+<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+</p>
 
 ### Database
 
-\<p>
+<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" />
-\</p>
+</p>
 
 ### Programming Languages
 
-\<p>
+<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=c,java,js](https://skillicons.dev/icons?i=c,java,js)" />
-\</p>
+</p>
 
 ### Tools & Platforms
 
-\<p>
+<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,render](https://skillicons.dev/icons?i=git,github,vscode,postman,render)" />
-\</p>
+</p>
 
 ---
 
